@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 배포 후 실제 도메인 주소로 교체해 주세요
+Sitemap: https://refuss-wirye.github.io/sitemap.xml
